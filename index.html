@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinTrade – Invest Smarter</title>
+
+<style>
+/* ------------------ RESET ------------------ */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Inter, sans-serif;
+}
+body{
+  background:#f9fafb;
+  color:#111;
+}
+
+/* ------------------ NAVBAR ------------------ */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 40px;
+  background:#fff;
+  box-shadow:0 2px 10px rgba(0,0,0,.05);
+}
+.logo{color:#2563eb}
+.navbar nav a{
+  margin:0 15px;
+  text-decoration:none;
+  color:#333;
+  font-weight:500;
+}
+
+/* ------------------ BUTTONS ------------------ */
+.btn{
+  padding:10px 20px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  transition:.3s;
+}
+.primary{
+  background:#2563eb;
+  color:#fff;
+}
+.secondary{
+  background:#e5e7eb;
+}
+.btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 12px 25px rgba(37,99,235,.25);
+}
+
+/* ------------------ HERO ------------------ */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:80px 40px;
+}
+.hero-text{
+  max-width:520px;
+}
+.hero-text h1{
+  font-size:46px;
+  margin-bottom:15px;
+}
+.hero-text p{
+  color:#555;
+  margin-bottom:25px;
+}
+.hero-buttons button{
+  margin-right:15px;
+}
+.hero img{
+  width:420px;
+  border-radius:16px;
+  box-shadow:0 30px 60px rgba(0,0,0,.1);
+}
+
+/* ------------------ SECTIONS ------------------ */
+section{
+  padding:70px 40px;
+  text-align:center;
+}
+h2{
+  font-size:32px;
+  margin-bottom:30px;
+}
+
+/* ------------------ GRID ------------------ */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+.card{
+  background:#fff;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 8px 20px rgba(0,0,0,.08);
+  transition:.3s;
+}
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 25px 50px rgba(0,0,0,.12);
+}
+
+/* ------------------ TESTIMONIALS ------------------ */
+.testimonials p{
+  color:#444;
+  margin:15px 0;
+}
+
+/* ------------------ PRICING ------------------ */
+.price{
+  font-size:38px;
+  color:#2563eb;
+  margin:15px 0;
+}
+
+/* ------------------ FAQ ------------------ */
+.faq-item{
+  background:#fff;
+  max-width:700px;
+  margin:15px auto;
+  padding:20px;
+  border-radius:12px;
+  cursor:pointer;
+  box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+.faq-item p{
+  display:none;
+  margin-top:10px;
+  color:#555;
+}
+
+/* ------------------ FOOTER ------------------ */
+footer{
+  background:#fff;
+  padding:25px;
+  text-align:center;
+  box-shadow:0 -2px 10px rgba(0,0,0,.05);
+}
+
+/* ------------------ ANIMATIONS ------------------ */
+.fade{
+  opacity:0;
+  transform:translateY(30px);
+  transition:.6s;
+}
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <h2 class="logo">FinTrade</h2>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="product.html">Products</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <button class="btn primary">Open Account</button>
+</header>
+
+
+<!-- HERO -->
+<section class="hero fade">
+  <div class="hero-text">
+    <h1>Invest Smarter. Trade Faster.</h1>
+    <p>India’s modern platform for stocks, mutual funds & derivatives.</p>
+    <div class="hero-buttons">
+      <button class="btn primary">Get Started</button>
+      <button class="btn secondary">Learn More</button>
+    </div>
+  </div>
+  <img src="https://via.placeholder.com/420x300" alt="Dashboard">
+</section>
+
+<!-- FEATURES -->
+<section class="fade">
+  <h2>Why Choose FinTrade?</h2>
+  <div class="grid">
+    <div class="card">📉 Low Brokerage</div>
+    <div class="card">📊 Live Market Data</div>
+    <div class="card">🔐 Secure Platform</div>
+    <div class="card">⚡ Fast Execution</div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="fade">
+  <h2>How It Works</h2>
+  <div class="grid">
+    <div class="card">1️⃣ Create Account</div>
+    <div class="card">2️⃣ Add Funds</div>
+    <div class="card">3️⃣ Start Trading</div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials fade">
+  <h2>What Users Say</h2>
+  <div class="grid">
+    <div class="card">
+      ⭐⭐⭐⭐⭐
+      <p>Best trading UI I’ve ever used.</p>
+      <strong>Rahul S.</strong>
+    </div>
+    <div class="card">
+      ⭐⭐⭐⭐⭐
+      <p>Perfect for beginners and pros.</p>
+      <strong>Ananya K.</strong>
+    </div>
+    <div class="card">
+      ⭐⭐⭐⭐☆
+      <p>Fast execution & clean design.</p>
+      <strong>Aman P.</strong>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="fade">
+  <h2>Simple Pricing</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Basic</h3>
+      <div class="price">₹0</div>
+      <p>Equity Delivery</p>
+      <button class="btn primary">Choose</button>
+    </div>
+    <div class="card">
+      <h3>Pro</h3>
+      <div class="price">₹20</div>
+      <p>Intraday & F&O</p>
+      <button class="btn primary">Choose</button>
+    </div>
+    <div class="card">
+      <h3>Premium</h3>
+      <div class="price">₹499</div>
+      <p>Advanced Tools</p>
+      <button class="btn primary">Choose</button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="fade">
+  <h2>FAQs</h2>
+  <div class="faq-item" onclick="toggleFaq(this)">
+    <h4>Is FinTrade safe?</h4>
+    <p>Yes, we use bank-level security and encrypted APIs.</p>
+  </div>
+  <div class="faq-item" onclick="toggleFaq(this)">
+    <h4>What are the charges?</h4>
+    <p>Equity delivery is free. Intraday & F&O are ₹20 per order.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 FinTrade. All rights reserved.
+</footer>
+
+<script>
+/* Scroll Animations */
+const fades=document.querySelectorAll('.fade');
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      e.target.classList.add('show');
+    }
+  });
+});
+fades.forEach(f=>observer.observe(f));
+
+/* FAQ Toggle */
+function toggleFaq(el){
+  const p=el.querySelector("p");
+  p.style.display=p.style.display==="block"?"none":"block";
+}
+</script>
+
+</body>
+</html>
+
